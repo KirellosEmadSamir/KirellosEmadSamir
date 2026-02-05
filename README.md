@@ -16,7 +16,7 @@
 [![Mail](https://img.shields.io/badge/kirellosemadsamir@gmail.com-blue?logo=Gmail&logoColor=blue&labelColor=black)](mailto:kirellosemadsamir@gmail.com)
 <br>
 [![HackerRank](https://img.shields.io/badge/HackerRank-Kirellos_Emad_Samir-brightgreen?logo=HackerRank&logoColor=Green&labelColor=black)](https://www.hackerrank.com/kirellos_emad)
-[![Leetcode](https://img.shields.io/badge/Leetcode-Kirellos_Emad_Samir-brightgreen?logo=Leetcode&logoColor=Green&labelColor=black)]([https://[[www.ha.com/kirellos_emad](https://leetcode.com/u/KirellosEmadSamir)](https://leetcode.com/u/KirellosEmadSamir/)](https://leetcode.com/u/KirellosEmadSamir))
+[![Leetcode](https://img.shields.io/badge/Leetcode-Kirellos_Emad_Samir-brightgreen?logo=Leetcode&logoColor=Green&labelColor=black)]([https://[[www.ha.com/kirellos_emad)
 </br>
 
 <div align="center">
