@@ -13,9 +13,10 @@
 <br>
 
 [![Linkedin](https://img.shields.io/badge/LinkedIn-Kirellos_Emad_Samir-blue?logo=Linkedin&logoColor=blue&labelColor=black)](https://www.linkedin.com/in/kirellos-emad-samir-07564a175/)
-[![Mail](https://img.shields.io/badge/kirellos_emad@yahoo.com-blue?logo=Gmail&logoColor=blue&labelColor=black)](mailto:kirellosemadsamir@gmail.com)
+[![Mail](https://img.shields.io/badge/kirellosemadsamir@gmail.com-blue?logo=Gmail&logoColor=blue&labelColor=black)](mailto:kirellosemadsamir@gmail.com)
 <br>
 [![HackerRank](https://img.shields.io/badge/HackerRank-Kirellos_Emad_Samir-brightgreen?logo=HackerRank&logoColor=Green&labelColor=black)](https://www.hackerrank.com/kirellos_emad)
+[![Leetcode](https://img.shields.io/badge/Leetcode-Kirellos_Emad_Samir-brightgreen?logo=Leetcode&logoColor=Green&labelColor=black)]([https://[www.ha.com/kirellos_emad](https://leetcode.com/u/KirellosEmadSamir/)](https://leetcode.com/u/KirellosEmadSamir))
 </br>
 
 <div align="center">
