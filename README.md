@@ -1,46 +1,98 @@
-<!-- "Header" -->
-<div align="center">
-  <img src="https://github.com/KirellosEmadSamir/KirellosEmadSamir/blob/main/images/welcome.png?raw=true" style="max-width: 100%;" alt="Welcome to my Github" />
-  <br />
-  <br />
-  <img height="200" width="85%"alt="Kirellos Emad Samir" src="https://github.com/KirellosEmadSamir/KirellosEmadSamir/blob/main/images/personal_note.png" />
-  <br />
-  <br />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/identity/signal-dark.svg">
+  <img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/identity/signal-light.svg" alt="KES monogram beside a progression from a microcontroller chip to a software window to a neural network: hardware, software, intelligence." width="100%">
+</picture>
 
-📝 ***Contact Me...*** <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">  [![Github](https://img.shields.io/github/followers/KirellosEmadSamir?label=Follow%20Me&style=social)](https://github.com/KirellosEmadSamir)
-<br>
-<br>
+# Kirellos Emad Samir
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-Kirellos_Emad_Samir-blue?logo=Linkedin&logoColor=blue&labelColor=black)](https://www.linkedin.com/in/kirellos-emad-samir-07564a175/)
-[![Mail](https://img.shields.io/badge/kirellosemadsamir@gmail.com-blue?logo=Gmail&logoColor=blue&labelColor=black)](mailto:kirellosemadsamir@gmail.com)
-<br>
-[![HackerRank](https://img.shields.io/badge/HackerRank-Kirellos_Emad_Samir-brightgreen?logo=HackerRank&logoColor=Green&labelColor=black)](https://www.hackerrank.com/kirellos_emad)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Kirellos_Emad_Samir-brightgreen?logo=leetcode&logoColor=yellow&labelColor=black)](https://leetcode.com/KirellosEmadSamir)
-</br>
+**Software Engineer · Embedded Systems Engineer · Technology Founder**
 
-<div align="center">
-<p style="display: flex; justify-contect: space-between;">
-<img style="border-radius: 5px; margin-bottom: 5px" alt="Github Contribution Stats" width="330px" height="240px" src="https://github-contribution-stats.vercel.app/api/?username=KirellosEmadSamir" />
-<img style="border-radius: 5px; margin: 0 0 5px 35px;" alt="GIF" width="320px" height="240px" src="https://miro.medium.com/max/875/1*Urc28sbnORGOW5oyohQ06g.gif" />
+*From hardware to software. From engineering to intelligence.*
+
+I engineer systems end to end: the electronics and microcontrollers at the edge, the software and architecture that connect them, and the intelligence that guides them. Alongside engineering, I found and direct technical education that prepares the next generation of engineers.
+
+## Engineering expertise
+
+<img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/icons/domains/software.svg" width="22" height="22" align="absmiddle" alt=""> **Software engineering & architecture**<br>
+Modular, maintainable systems with clear interfaces, sound architecture, and disciplined testing.
+
+<img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/icons/domains/embedded.svg" width="22" height="22" align="absmiddle" alt=""> **Embedded hardware & software**<br>
+From electronics and circuit design to firmware, drivers, and hardware–software integration.
+
+<img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/icons/domains/robotics.svg" width="22" height="22" align="absmiddle" alt=""> **Robotics & autonomous systems**<br>
+Mechatronics, sensing, actuation, control, and simulation-driven development.
+
+<img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/icons/domains/ai.svg" width="22" height="22" align="absmiddle" alt=""> **AI & agentic engineering**<br>
+LLM-based and multi-agent systems built for dependable integration and human oversight.
+
+<img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/icons/domains/leadership.svg" width="22" height="22" align="absmiddle" alt=""> **Engineering leadership & entrepreneurship**<br>
+Founding and directing technical education organizations, programs, and teams.
+
+## Experience
+
+### Current positions
+
+**Software Engineer** · Innovation Technologies<br>
+Designing and developing scalable, reliable software systems with a focus on software architecture, system integration, and engineering excellence. Contributing across the full software development lifecycle, from technical design and implementation to testing, validation, and continuous improvement.
+
+**Founder & CEO** · [Transistech Academy](https://transistech.com)<br>
+Leading a technology education initiative that empowers young learners through programming, electronics, robotics, and artificial intelligence, combining technology entrepreneurship, educational innovation, and organizational leadership.
+
+**Technical Director** · [Learn-in-Depth](https://www.learn-in-depth.com)<br>
+Leading technical education programs, overseeing curriculum development, managing instructors, and reviewing educational content to ensure technical accuracy and quality before publication.
+
+**Embedded Hardware Engineer** · Egyptian Armed Forces<br>
+Contributing to embedded hardware and electronics engineering, with a focus on professional engineering practices and technical development.
+
+### Previous experience
+
+**Technical Embedded Engineer / Egypt Representative** · Microchip Technology<br>
+Professional experience in embedded systems engineering, semiconductor and microcontroller technologies, technical customer support, and hardware–software integration.
+
+## Technical stack
+
+<p>
+  <img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/icons/stack/c.svg" width="26" height="26" alt="C" title="C">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/icons/stack/cplusplus.svg" width="26" height="26" alt="C++" title="C++">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/icons/stack/python.svg" width="26" height="26" alt="Python" title="Python">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/icons/stack/typescript.svg" width="26" height="26" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/icons/stack/fastapi.svg" width="26" height="26" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/icons/stack/ollama.svg" width="26" height="26" alt="Ollama" title="Ollama">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/icons/stack/ros.svg" width="26" height="26" alt="ROS 2" title="ROS 2">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/icons/stack/linux.svg" width="26" height="26" alt="Linux" title="Linux">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/icons/stack/docker.svg" width="26" height="26" alt="Docker" title="Docker">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/icons/stack/githubactions.svg" width="26" height="26" alt="GitHub Actions" title="GitHub Actions">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/icons/stack/postgresql.svg" width="26" height="26" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/icons/stack/react.svg" width="26" height="26" alt="React" title="React">
 </p>
-## 📈 My Contributions <br>
 
-![trophy](https://github-profile-trophy.vercel.app/?username=KirellosEmadSamir&theme=onedark)
+- **Languages** — C · C++ · Python · JavaScript · TypeScript
+- **Software & architecture** — FastAPI · REST APIs · Software Architecture · System Architecture · Design Patterns
+- **AI & agentic** — Large Language Models (LLMs) · Agentic AI · Multi-Agent Systems · Ollama · Prompt Engineering
+- **Robotics** — ROS 2 · PX4 · MAVROS · Gazebo · Digital Twin
+- **Embedded** — Embedded C · ARM · AVR · Microcontrollers · RTOS
+- **Protocols** — UART · SPI · I2C · CAN · MQTT · TCP/IP
+- **Hardware** — Electronics · PCB Design · Circuit Design · Hardware Integration
+- **DevOps** — Linux · Ubuntu · Docker · Git · GitHub · GitHub Actions
+- **Databases** — SQLite · PostgreSQL · SQL
+- **Quality** — Unit Testing · Integration Testing · System Validation · CI/CD
+- **Web** — HTML · CSS · React · Node.js
+- **Tools** — Proteus · Microchip Studio · MATLAB · Simulink
 
-## 🛠️ languages and tools
-<code><img height="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg"></code>
-<code><img height="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg"></code> 
-<code><img height="50" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"></code> 
-<code><img height="50" src="https://user-images.githubusercontent.com/674621/71187801-14e60a80-2280-11ea-94c9-e56576f76baf.png"></code> 
-<code><img height="50" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Notepad%2B%2B_Logo.svg/2367px-Notepad%2B%2B_Logo.svg.png"></code>
-<code><img height="50" src="https://www.devopsschool.com/trainer/assets/images/makefiles-logo.png"></code> 
-<code><img height="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg"> </code>
-<!-- Footer -->
+## Education
 
-<div align="center">
+**Bachelor's Degree in Mechatronics Engineering**
 
-<img height="120" alt="Thanks for visiting " width="100%" src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/marquee.svg" />
-<br />
+## Selected public work
 
-![Visitor Count](https://profile-counter.glitch.me/KirellosEmadSamir/count.svg)
+**[AVR Drivers and Projects](https://github.com/KirellosEmadSamir/AVR-Drivers-and-Projects)** — An embedded engineering educational resource: ATmega32 peripheral drivers, practical microcontroller implementations, and engineering examples.<br>
+*Embedded C · AVR / ATmega32 · Proteus*
+
+**[DEY-AVR-G3-ED](https://github.com/KirellosEmadSamir/DEY-AVR-G3-ED)** — NTI graduation project: a layered AVR codebase with peripheral drivers, sensor and display interfaces, and motor control.<br>
+*Embedded C · AVR · Proteus*
+
+[All public repositories →](https://github.com/KirellosEmadSamir?tab=repositories)
+
+## Connect
+
+[Portfolio](https://CEO.transistech.com) · [LinkedIn](https://www.linkedin.com/in/kirellosemadsamir) · [Email](mailto:kirellosemadsamir@gmail.com)

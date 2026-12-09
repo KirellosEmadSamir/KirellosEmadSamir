@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Kirellos Emad Samir — KES engineering signature</title>
+  <desc id="desc">A KES monogram beside a left-to-right progression: a microcontroller chip, a software window, and a neural network, joined by signal traces — from hardware to software to intelligence.</desc>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="6" fill="#F4F7F9" stroke="#D3DEE4"/>
+  <rect x="32" y="32" width="300" height="256" rx="4" fill="#E3ECF1"/>
+  <g transform="translate(-4 -17)"><path d="M65 87V221M65 154L133 87M65 154L133 221M155 87V221M155 87H223M155 154H212M155 221H223M308 87H257L239 105V132L257 154H290L308 174V202L290 221H239" fill="none" stroke="#10283A" stroke-width="9" stroke-linecap="square"/></g>
+  <path d="M62 236H302" stroke="#1769A0" stroke-width="3"/>
+  <text x="62" y="266" fill="#4B6878" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="3.2">KIRELLOS EMAD SAMIR</text>
+  <!-- hardware -->
+  <path d="M463 71V85M463 195V209M481.5 71V85M481.5 195V209M500 71V85M500 195V209M518.5 71V85M518.5 195V209M537 71V85M537 195V209M431 103H445M555 103H569M431 121.5H445M555 121.5H569M431 140H445M555 140H569M431 158.5H445M555 158.5H569M431 177H445M555 177H569" stroke="#12756B" stroke-width="3"/>
+  <rect x="445" y="85" width="110" height="110" rx="6" fill="#FFFFFF" stroke="#12756B" stroke-width="3"/>
+  <rect x="475" y="115" width="50" height="50" rx="2" fill="#12756B" opacity=".22" stroke="#12756B" stroke-width="2"/>
+  <circle cx="458" cy="98" r="3.5" fill="#12756B"/>
+  <!-- hardware to software -->
+  <path d="M569 121.5H612L630.5 140M569 158.5H612L630.5 140M569 140H690" fill="none" stroke="#8AA5B3" stroke-width="3"/>
+  <circle cx="630.5" cy="140" r="5" fill="#1769A0"/>
+  <!-- software -->
+  <rect x="690" y="80" width="160" height="120" rx="8" fill="#FFFFFF" stroke="#1769A0" stroke-width="3"/>
+  <path d="M690 102H850" stroke="#1769A0" stroke-width="2" opacity=".6"/>
+  <g fill="#1769A0" opacity=".8"><circle cx="706" cy="91" r="3"/><circle cx="718" cy="91" r="3"/><circle cx="730" cy="91" r="3"/></g>
+  <g stroke-linecap="round" stroke-width="6"><path d="M710 124H768" stroke="#1769A0"/><path d="M726 142H812M726 160H780" stroke="#8AA5B3"/><path d="M710 178H738" stroke="#1769A0"/><path d="M754 178H760" stroke="#A8650A"/></g>
+  <!-- software to intelligence -->
+  <path d="M850 140H900L935 105H977M900 140L935 175H977" fill="none" stroke="#8AA5B3" stroke-width="3"/>
+  <circle cx="900" cy="140" r="5" fill="#A8650A"/>
+  <!-- intelligence -->
+  <path d="M985 105L1040 85M985 105L1040 140M985 105L1040 195M985 175L1040 85M985 175L1040 140M985 175L1040 195M1040 85L1095 140M1040 140L1095 140M1040 195L1095 140" stroke="#A8650A" stroke-width="2" opacity=".55"/>
+  <g fill="#FFFFFF" stroke="#A8650A" stroke-width="3"><circle cx="985" cy="105" r="8"/><circle cx="985" cy="175" r="8"/><circle cx="1040" cy="85" r="8"/><circle cx="1040" cy="140" r="8"/><circle cx="1040" cy="195" r="8"/></g>
+  <circle cx="1095" cy="140" r="11" fill="#A8650A"/>
+  <circle cx="1095" cy="140" r="19" fill="none" stroke="#A8650A" stroke-width="2" opacity=".5"/>
+  <!-- axis -->
+  <path d="M420 236H1150" stroke="#B5C7D0" stroke-width="2"/>
+  <path d="M500 230V242M770 230V242M1040 230V242" stroke="#4B6878" stroke-width="2"/>
+  <g fill="#4B6878" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="3.2" text-anchor="middle"><text x="500" y="266">HARDWARE</text><text x="770" y="266">SOFTWARE</text><text x="1040" y="266">INTELLIGENCE</text></g>
+</svg>
