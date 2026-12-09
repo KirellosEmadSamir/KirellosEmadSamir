@@ -41,12 +41,12 @@ Leading a technology education initiative that empowers young learners through p
 **Technical Director** · [Learn-in-Depth](https://www.learn-in-depth.com)<br>
 Leading technical education programs, overseeing curriculum development, managing instructors, and reviewing educational content to ensure technical accuracy and quality before publication.
 
-**Embedded Hardware Engineer** · Egyptian Armed Forces<br>
+**Embedded Hardware Engineer** · <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/experience/egyptian-armed-forces-dark.svg"><img src="https://raw.githubusercontent.com/KirellosEmadSamir/KirellosEmadSamir/main/assets/experience/egyptian-armed-forces-light.svg" width="166" height="24" align="top" alt="Egyptian Armed Forces"></picture><br>
 Contributing to embedded hardware and electronics engineering, with a focus on professional engineering practices and technical development.
 
 ### Previous experience
 
-**Technical Embedded Engineer / Egypt Representative** · Microchip Technology<br>
+**Technical Embedded Engineer / Egypt Representative** · [Microchip Technology](https://www.microchip.com/)<br>
 Professional experience in embedded systems engineering, semiconductor and microcontroller technologies, technical customer support, and hardware–software integration.
 
 ## Technical stack
