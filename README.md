@@ -32,7 +32,7 @@ Founding and directing technical education organizations, programs, and teams.
 
 ### Current positions
 
-**Software Engineer** · Innovation Technologies<br>
+**Software Engineer** · [Innovation Technologies](http://innovation-technologies.de/)<br>
 Designing and developing scalable, reliable software systems with a focus on software architecture, system integration, and engineering excellence. Contributing across the full software development lifecycle, from technical design and implementation to testing, validation, and continuous improvement.
 
 **Founder & CEO** · [Transistech Academy](https://transistech.com)<br>
